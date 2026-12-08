@@ -367,7 +367,7 @@ export default async function DashboardPage(props: { searchParams?: Promise<{ ra
       : userDb?.role === "SUPERVISOR"
         ? "Supervisor"
         : "Administrador";
-  const orgName = userDb?.organization?.name || "Hotel Italia";
+  const orgName = userDb?.organization?.name || "Presenxa";
   const locName = userDb?.location?.name || "Sede Central";
 
   return (

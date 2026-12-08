@@ -79,7 +79,7 @@ async function renderFrontCanvas(
   ctx.fillStyle = "#1E293B";
   ctx.font = "bold 24px sans-serif";
   ctx.textAlign = "center";
-  ctx.fillText(options.organizationName || "Hotel Italia", canvas.width / 2, 60);
+  ctx.fillText(options.organizationName || "Presenxa", canvas.width / 2, 60);
 
   ctx.fillStyle = "#64748B";
   ctx.font = "bold 16px sans-serif";
@@ -143,7 +143,7 @@ function renderBackCanvas(
   backCtx.font = "bold 24px sans-serif";
   backCtx.textAlign = "center";
   backCtx.fillText(
-    `${options.organizationName || "Hotel Italia"} · REVERSO`,
+    `${options.organizationName || "Presenxa"} · REVERSO`,
     backCanvas.width / 2,
     60
   );

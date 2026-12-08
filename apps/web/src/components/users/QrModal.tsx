@@ -227,7 +227,7 @@ export function QrModal({ isOpen, onClose, user, onRegenerateQr, onPrint }: QrMo
           <div class="badge-wrapper">
             <div class="header">
               <div class="punch-hole"></div>
-              <div class="org"><span class="dot"></span> ${user.locationName || "Hotel Italia"} · PASE OFICIAL</div>
+              <div class="org"><span class="dot"></span> ${user.locationName || "Presenxa"} · PASE OFICIAL</div>
             </div>
             <div class="accent-bar"></div>
             <div class="content">

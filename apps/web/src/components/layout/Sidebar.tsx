@@ -335,7 +335,7 @@ export function Sidebar({
       {userRole && ADMIN_ROLES.includes(userRole) && (
         <div className="p-3 border-t border-surface-200 dark:border-surface-800 bg-surface-50/50 dark:bg-surface-900/40 shrink-0 space-y-2">
           <AdminManualButton variant="sidebar" userRole={userRole} />
-          <AdminWhatsAppSupportButton variant="sidebar" userRole={userRole} />
+          <AdminWhatsAppSupportButton variant="sidebar" userRole={userRole} organizationName={orgName} />
         </div>
       )}
 

@@ -43,7 +43,7 @@ export function BulkPrintModal({
   isOpen,
   onClose,
   users,
-  defaultOrgName = "Hotel Italia",
+  defaultOrgName = "Presenxa",
 }: BulkPrintModalProps) {
   const { toast } = useToast();
   const titleId = useId();

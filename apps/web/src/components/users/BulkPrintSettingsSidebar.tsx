@@ -407,7 +407,7 @@ export function BulkPrintSettingsSidebar({
           type="text"
           value={options.organizationName || ""}
           onChange={(e) => updateOption("organizationName", e.target.value)}
-          placeholder="Ej: HOTEL ITALIA"
+          placeholder="Ej: Mi Empresa"
           className="w-full px-2.5 py-1.5 text-xs rounded-lg bg-surface-50 dark:bg-white/5 border border-surface-200 dark:border-white/10 text-surface-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary-500"
         />
       </div>

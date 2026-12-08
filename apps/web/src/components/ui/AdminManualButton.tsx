@@ -76,13 +76,13 @@ export function AdminManualButton({
       const url = window.URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = url;
-      link.download = "Manual_Administrador_Hotel_Italia.pdf";
+      link.download = "Manual_Administrador_Presenxa.pdf";
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
       window.URL.revokeObjectURL(url);
 
-      toast.success("Manual de Hotel Italia descargado correctamente");
+      toast.success("Manual de Presenxa descargado correctamente");
       onDownloaded?.();
     } catch (error: any) {
       console.error("[ManualDownload] Error:", error);
@@ -110,7 +110,7 @@ export function AdminManualButton({
             </div>
             <div className="min-w-0">
               <p className="text-xs font-bold text-surface-900 dark:text-white truncate group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
-                Manual Hotel Italia
+                Manual Presenxa
               </p>
               <p className="text-[11px] text-surface-500 dark:text-surface-400 font-mono">
                 Guía Oficial PDF
@@ -173,7 +173,7 @@ export function AdminManualButton({
           ) : (
             <BookOpen className="w-4 h-4 text-primary-500 dark:text-primary-400 shrink-0 group-hover:scale-110 transition-transform" />
           )}
-          <span className="truncate">Manual del Administrador (Hotel Italia)</span>
+          <span className="truncate">Manual del Administrador (Presenxa)</span>
         </div>
         <span className="text-[11px] font-mono font-bold text-primary-600 dark:text-primary-300 bg-primary-100 dark:bg-primary-500/20 px-1.5 py-0.5 rounded border border-primary-200 dark:border-primary-500/30">
           PDF
@@ -195,8 +195,8 @@ export function AdminManualButton({
           "relative min-w-11 min-h-11 sm:min-w-9 sm:min-h-9 rounded-xl text-surface-500 dark:text-surface-400 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-surface-100 dark:hover:bg-surface-800 transition-all duration-200 cursor-pointer group flex items-center justify-center",
           className
         )}
-        title="Descargar Manual de Administrador — Hotel Italia (PDF)"
-        aria-label="Descargar Manual de Administrador Hotel Italia"
+        title="Descargar Manual de Administrador — Presenxa (PDF)"
+        aria-label="Descargar Manual de Administrador Presenxa"
       >
         {isDownloading ? (
           <Loader2 className="w-4 h-4 animate-spin text-primary-500" aria-hidden="true" />
@@ -232,13 +232,13 @@ export function AdminManualButton({
             </div>
             <div>
               <h3 className="text-sm font-bold text-surface-900 dark:text-white tracking-tight flex items-center gap-2">
-                <span>Manual de Administrador — Hotel Italia</span>
+                <span>Manual de Administrador — Presenxa</span>
                 <span className="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-primary-50 dark:bg-primary-950/60 text-primary-700 dark:text-primary-300 border border-primary-200 dark:border-primary-800/40">
                   OFICIAL
                 </span>
               </h3>
               <p className="text-[11px] text-surface-500 dark:text-surface-400 font-medium">
-                Guía Oficial de Control de Asistencias & Operaciones · Hotel Italia
+                Guía Oficial de Control de Asistencias & Operaciones · Presenxa
               </p>
             </div>
           </div>
@@ -248,14 +248,14 @@ export function AdminManualButton({
         </div>
 
         <p className="text-xs text-surface-600 dark:text-surface-300 mb-4 leading-relaxed">
-          Documento oficial actualizado (v3.1) con las 2 PWAs independientes (Portal Colaborador y Presenxa Kiosk), protocolos 24/7, validación de DNI con foto, horas extras, Kardex vacacional, Pre-Planilla contable con control de incompletos, alcance RBAC por sede y solución de problemas de Hotel Italia.
+          Documento oficial actualizado (v3.1) con las 2 PWAs independientes (Portal Colaborador y Presenxa Kiosk), protocolos 24/7, validación de DNI con foto, horas extras, Kardex vacacional, Pre-Planilla contable con control de incompletos, alcance RBAC por sede y solución de problemas en Presenxa.
         </p>
 
         {/* Feature chips */}
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 mb-4 text-[11px]">
           <div className="flex items-center gap-1.5 p-2 rounded-xl bg-surface-50 dark:bg-surface-950/60 border border-surface-200 dark:border-surface-800 font-medium text-surface-700 dark:text-surface-300">
             <ShieldCheck className="w-3.5 h-3.5 text-primary-500 shrink-0" />
-            <span className="truncate">Hotel Italia</span>
+            <span className="truncate">Presenxa Enterprise</span>
           </div>
           <div className="flex items-center gap-1.5 p-2 rounded-xl bg-surface-50 dark:bg-surface-950/60 border border-surface-200 dark:border-surface-800 font-medium text-surface-700 dark:text-surface-300">
             <FileText className="w-3.5 h-3.5 text-primary-500 shrink-0" />
@@ -280,7 +280,7 @@ export function AdminManualButton({
             ) : (
               <FileDown className="w-4 h-4" />
             )}
-            <span>Descargar Manual Hotel Italia (PDF)</span>
+            <span>Descargar Manual Presenxa (PDF)</span>
           </button>
 
           <button
@@ -308,14 +308,14 @@ export function AdminManualButton({
         "inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-surface-800 text-surface-800 dark:text-surface-200 border border-surface-200 dark:border-surface-700 hover:border-primary-500/50 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-primary-50/50 dark:hover:bg-primary-950/30 shadow-sm transition-all duration-200 active:scale-95 disabled:opacity-50 cursor-pointer group",
         className
       )}
-      title="Descargar Manual Oficial de Hotel Italia en PDF"
+      title="Descargar Manual Oficial de Presenxa en PDF"
     >
       {isDownloading ? (
         <Loader2 className="w-3.5 h-3.5 animate-spin text-primary-500" />
       ) : (
         <FileDown className="w-3.5 h-3.5 text-primary-600 dark:text-primary-400 group-hover:scale-110 transition-transform" />
       )}
-      <span>Manual Hotel Italia (PDF)</span>
+      <span>Manual Presenxa (PDF)</span>
       <span className="text-[11px] font-mono font-bold px-1.5 py-0.2 rounded bg-primary-100 dark:bg-primary-500/20 text-primary-700 dark:text-primary-300 border border-primary-200 dark:border-primary-500/30">
         v3.1
       </span>

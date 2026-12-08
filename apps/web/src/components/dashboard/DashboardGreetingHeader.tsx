@@ -23,7 +23,7 @@ export interface DashboardGreetingHeaderProps {
 export function DashboardGreetingHeader({
   userName = "Administrador",
   userRole = "Administrador",
-  organizationName = "Hotel Italia",
+  organizationName = "Presenxa",
   locationName = "Sede Principal",
 }: DashboardGreetingHeaderProps) {
   const [greeting, setGreeting] = useState<string>("Hola");

@@ -6,6 +6,7 @@ const { auth } = NextAuth(authConfig);
 
 // Rutas que NO requieren autenticación
 const PUBLIC_ROUTES = new Set([
+  "/landing",
   "/login",
   "/kiosk",
   "/kiosk/manifest.webmanifest",
@@ -24,6 +25,7 @@ const PUBLIC_API_ROUTES = [
   "/api/notifications/send",
   "/api/notifications/subscribe",
   "/api/webhooks/qstash",
+  "/api/integrations",
   "/api/health",
 ];
 

@@ -21,7 +21,7 @@ export function CommandCenterHeader({
   sedeId = "LIM-01",
   userRole: _userRole = "Administrador Principal",
   userName: _userName = "Administrador",
-  userEmail: _userEmail = "admin@hotelitalia.com",
+  userEmail: _userEmail = "admin@presenxa.com",
 }: Readonly<CommandCenterHeaderProps>) {
   const [currentTime, setCurrentTime] = useState<string>("");
   const [currentDate, setCurrentDate] = useState<string>("");

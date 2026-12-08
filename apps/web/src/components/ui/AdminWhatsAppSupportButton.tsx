@@ -43,7 +43,7 @@ export function AdminWhatsAppSupportButton({
   variant = "button",
   userRole,
   userName,
-  organizationName: _organizationName = "Hotel Italia",
+  organizationName = "Presenxa",
   phone = "51951171534",
   customMessage,
   className,
@@ -53,17 +53,17 @@ export function AdminWhatsAppSupportButton({
     return null;
   }
 
-  // Generación de mensaje personalizado contextual exclusivo para Hotel Italia
+  // Generación de mensaje personalizado contextual para soporte Presenxa
   const buildMessage = () => {
     if (customMessage) return customMessage;
     const parts = [
-      "¡Hola! Necesito soporte técnico especializado para el sistema de asistencias de Hotel Italia.",
+      "¡Hola! Necesito soporte técnico especializado para el sistema de asistencias Presenxa.",
     ];
     if (userName) {
       parts.push(`👤 Administrador: ${userName}`);
     }
     parts.push(
-      "🏨 Empresa: Hotel Italia",
+      `🏢 Empresa: ${organizationName}`,
       "¿Podrías asistirme por favor? Muchas gracias."
     );
     return parts.join("\n");
@@ -84,14 +84,14 @@ export function AdminWhatsAppSupportButton({
           "flex items-center justify-between w-full p-2.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 hover:border-emerald-500/40 text-xs font-semibold transition-all duration-200 active:scale-98 group cursor-pointer",
           className
         )}
-        title="Abrir chat de soporte en WhatsApp para Hotel Italia (951 171 534)"
+        title="Abrir chat de soporte en WhatsApp para Presenxa (951 171 534)"
       >
         <div className="flex items-center gap-2 min-w-0">
           <div className="w-6 h-6 rounded-lg bg-emerald-500 text-white flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform shadow-sm">
             <WhatsAppIcon className="w-3.5 h-3.5" />
           </div>
           <div className="truncate text-left">
-            <span className="block font-bold text-[11px] leading-tight">Soporte Hotel Italia</span>
+            <span className="block font-bold text-[11px] leading-tight">Soporte Presenxa</span>
             <span className="text-[11px] opacity-80 font-mono">951 171 534</span>
           </div>
         </div>
@@ -119,7 +119,7 @@ export function AdminWhatsAppSupportButton({
           <div className="w-5 h-5 rounded-md bg-emerald-500 text-white flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform shadow-xs">
             <WhatsAppIcon className="w-3 h-3" />
           </div>
-          <span className="truncate">Soporte Hotel Italia (951 171 534)</span>
+          <span className="truncate">Soporte Presenxa (951 171 534)</span>
         </div>
         <ExternalLink className="w-3 h-3 text-surface-400 group-hover:text-emerald-500 transition-colors shrink-0" />
       </a>
@@ -146,13 +146,13 @@ export function AdminWhatsAppSupportButton({
             </div>
             <div>
               <h3 className="text-sm font-bold text-surface-900 dark:text-white tracking-tight flex items-center gap-2">
-                <span>Soporte Directo — Hotel Italia</span>
+                <span>Soporte Directo — Presenxa</span>
                 <span className="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
                   WHATSAPP
                 </span>
               </h3>
               <p className="text-[11px] text-surface-500 dark:text-surface-400 font-medium">
-                Atención técnica directa para administradores de Hotel Italia
+                Atención técnica directa para administradores de {organizationName}
               </p>
             </div>
           </div>
@@ -162,7 +162,7 @@ export function AdminWhatsAppSupportButton({
         </div>
 
         <p className="text-xs text-surface-600 dark:text-surface-300 mb-4 leading-relaxed">
-          ¿Dudas técnicas, problemas con marcación de colaboradores o configuración de turnos y sedes de Hotel Italia? Inicia una conversación directa con soporte especializado a través de WhatsApp.
+          ¿Dudas técnicas, problemas con marcación de colaboradores o configuración de turnos y sedes? Inicia una conversación directa con soporte especializado de Presenxa a través de WhatsApp.
         </p>
 
         <a
@@ -172,7 +172,7 @@ export function AdminWhatsAppSupportButton({
           className="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-semibold text-xs transition-all shadow-sm hover:shadow-md hover:shadow-emerald-600/20 active:scale-[0.99] cursor-pointer group"
         >
           <WhatsAppIcon className="w-4 h-4 group-hover:scale-110 transition-transform" />
-          <span>Abrir Soporte en WhatsApp · Hotel Italia (+51 951 171 534)</span>
+          <span>Abrir Soporte en WhatsApp · Presenxa (+51 951 171 534)</span>
           <ExternalLink className="w-3.5 h-3.5 opacity-80" />
         </a>
       </section>

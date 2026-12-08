@@ -6,8 +6,8 @@ import { Shield, MapPin, FileText, QrCode as QrIcon, Phone, Clock, Lock } from "
 export type BadgeOrientation = "vertical" | "horizontal";
 
 export const BRAND_COLOR_PRESETS = [
-  { key: "brand-green", label: "Verde Hotel Italia", hex: "#00A650" },
-  { key: "brand-red", label: "Rojo Hotel Italia", hex: "#ED1B24" },
+  { key: "brand-green", label: "Verde Presenxa", hex: "#00A650" },
+  { key: "brand-red", label: "Rojo Alerta", hex: "#ED1B24" },
   { key: "brand-slate", label: "Grafito Carbón", hex: "#1F1F1F" },
   { key: "brand-gold", label: "Dorado Hotelero", hex: "#C59B27" },
   { key: "brand-navy", label: "Azul Marino", hex: "#0A2540" },
@@ -66,7 +66,7 @@ export function CredentialBadge({
 }: CredentialBadgeProps) {
   const accentHex = options.accentColor || "#00A650";
   const initials = `${user.firstName?.[0] || ""}${user.lastName?.[0] || ""}`.toUpperCase();
-  const orgName = options.organizationName || user.locationName || "Hotel Italia";
+  const orgName = options.organizationName || user.locationName || "Presenxa";
   const logoSrc = options.logoUrl || "/brand/logo.png";
 
   const isVertical = options.orientation === "vertical";
